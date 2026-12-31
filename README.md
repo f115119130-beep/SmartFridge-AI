@@ -8,11 +8,13 @@
 
 ## Demo Video
 
-[![Watch the SmartFridge AI demo](https://img.youtube.com/vi/1M3NTFuS6h4/hqdefault.jpg)](https://www.youtube.com/watch?v=1M3NTFuS6h4)
+[![Watch the SmartFridge AI demo](https://img.youtube.com/vi/HZSuf9bm9mE/hqdefault.jpg)](https://youtu.be/HZSuf9bm9mE)
 
-[Watch on YouTube (3 min 19 s)](https://www.youtube.com/watch?v=1M3NTFuS6h4)
+[Watch on YouTube (3 min 30 s)](https://youtu.be/HZSuf9bm9mE)
 
-English narration and subtitles accompany real Mandarin conversations. The narration and assistant voice are synthetic. Live interaction starts at **1:28**, inventory history at **2:35**, and photo recognition at **3:01**.
+English narration and subtitles accompany real Mandarin conversations. The narration and assistant voice are synthetic.
+
+[0:20 AI models](https://youtu.be/HZSuf9bm9mE?t=20) · [0:35 Function calling](https://youtu.be/HZSuf9bm9mE?t=35) · [0:47 Inventory checks](https://youtu.be/HZSuf9bm9mE?t=47) · [1:19 Recipe retrieval](https://youtu.be/HZSuf9bm9mE?t=79) · [1:35 Live voice](https://youtu.be/HZSuf9bm9mE?t=95) · [2:43 Inventory history](https://youtu.be/HZSuf9bm9mE?t=163) · [2:59 Speech to text](https://youtu.be/HZSuf9bm9mE?t=179) · [3:09 Photo recognition](https://youtu.be/HZSuf9bm9mE?t=189)
 
 ## Screenshots
 

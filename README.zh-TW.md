@@ -8,11 +8,13 @@
 
 ## 示範影片
 
-[![觀看小冰智慧冰箱助手示範影片](https://img.youtube.com/vi/1M3NTFuS6h4/hqdefault.jpg)](https://www.youtube.com/watch?v=1M3NTFuS6h4)
+[![觀看小冰智慧冰箱助手示範影片](https://img.youtube.com/vi/HZSuf9bm9mE/hqdefault.jpg)](https://youtu.be/HZSuf9bm9mE)
 
-[在 YouTube 觀看完整影片（3 分 19 秒）](https://www.youtube.com/watch?v=1M3NTFuS6h4)
+[在 YouTube 觀看完整影片（3 分 30 秒）](https://youtu.be/HZSuf9bm9mE)
 
-影片保留使用者的中文對話原聲，搭配英文旁白與字幕。英文旁白和小冰的回覆使用合成語音。**1:28** 開始即時語音操作，**2:35** 查看入庫紀錄，**3:01** 示範圖片辨識。
+影片保留使用者的中文對話原聲，搭配英文旁白與字幕。英文旁白和小冰的回覆使用合成語音。
+
+[0:20 模型與輸入方式](https://youtu.be/HZSuf9bm9mE?t=20) · [0:35 工具呼叫](https://youtu.be/HZSuf9bm9mE?t=35) · [0:47 庫存防錯](https://youtu.be/HZSuf9bm9mE?t=47) · [1:19 食譜檢索](https://youtu.be/HZSuf9bm9mE?t=79) · [1:35 即時語音](https://youtu.be/HZSuf9bm9mE?t=95) · [2:43 入庫紀錄](https://youtu.be/HZSuf9bm9mE?t=163) · [2:59 錄音轉文字](https://youtu.be/HZSuf9bm9mE?t=179) · [3:09 圖片辨識](https://youtu.be/HZSuf9bm9mE?t=189)
 
 ## 系統截圖
 
