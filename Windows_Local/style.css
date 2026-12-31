@@ -1,0 +1,44 @@
+body,.gradio-container,.gradio-container .main{background:#f6f7f1!important}
+.gradio-container{max-width:960px!important;margin:auto!important;padding:12px!important;--body-text-color:#173f34;--block-background-fill:white;--input-background-fill:white;--background-fill-primary:white;--body-text-color-subdued:#50685f}
+footer{display:none!important}
+#brand{font:bold 21px system-ui;color:#104d3d;display:flex;align-items:center;gap:10px}
+#brand span{font:500 14px system-ui;color:#567168}
+#hero{background:#114d3d;border-radius:24px;position:relative;padding:24px 30px;overflow:hidden}
+#hero strong{font:700 clamp(23px,4vw,32px) system-ui;color:white}
+#hero p{margin:7px 0 0;color:#d6efdd;font-size:15px;width:78%}
+#hero svg{position:absolute;right:4%;height:96%;top:3%;width:19%}
+#chips{gap:9px;justify-content:center}
+#chips button,#new,#upload{background:white!important;color:#134c39!important;border-radius:30px!important;border:1px solid #bbd6c7!important;box-shadow:none!important;font-size:15px!important;min-width:125px!important}
+#chips button{background:#e7f8bd!important;border-color:transparent!important}
+#chips button:hover,#upload:hover{background:#d2f58f!important}
+#chat,#composer{border-radius:20px!important;border:1px solid #d8e2db!important;background:white!important}
+#chat .message.user{background:#e5f6cb!important}
+#chat .message,#chat .message *{color:#163c30!important}
+#call{background:#12503f;color:white;border-radius:25px;padding:12px 22px;cursor:pointer;font:bold 15px system-ui;width:100%}
+#status{color:#396454;font:14px system-ui;line-height:1.55}
+#controls{align-items:center}
+@media(max-width:620px){.gradio-container{padding:10px!important}#hero{padding:18px}#hero p{font-size:13px}#hero svg{right:2%}#brand span{display:none}}
+#main-tabs .tabitem{padding:12px 0!important;border:none!important;background:transparent!important}
+#main-tabs [role=tab]{font-size:16px!important;font-weight:650!important;color:#456257!important;border:0!important;padding:9px 19px!important;border-radius:12px!important}
+#main-tabs [role=tab][aria-selected=true]{background:#14533b!important;color:white!important}
+#main-tabs [role=tablist]{gap:7px;border:none!important;padding:2px 0!important}
+#ledger-head{background:#114d3d;color:#fff;border-radius:22px;padding:25px 28px}
+#ledger-head strong{font-size:28px;color:#fff}
+#ledger-head p{color:#d8f0e1;margin:6px 0 0;font-size:15px}
+#ledger-refresh{background:#dbf5a1!important;color:#104d3d!important;border:none!important;border-radius:13px!important}
+#filters{align-items:stretch;gap:10px}
+#filters input,#filters .wrap{color:#173f34!important}
+#ledger-mode label{color:#184c39!important;background:white!important;border-radius:14px!important}
+#ledger-mode label:has(input:checked){background:#e7f8bd!important}
+#ledger-mode input{accent-color:#14533b}
+#ledger-list{color:#163c30;font-size:16px}
+.ledger-top,.lb header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px}
+.ledger-top{margin:8px 3px 16px}.ledger-top strong,.lr strong{color:#123f31;font-size:18px}
+.lb{margin-bottom:16px;border:1px solid #d8e2db;border-radius:18px;overflow:hidden;background:#fff}
+.lb header{padding:13px 20px;background:#e7efe7;font-size:15px;font-weight:600;color:#194e3c}
+.lb header span,.ledger-top span,.lr span{color:#4d695e;font-size:14px}
+.lr{display:grid;align-items:center;grid-template-columns:1.2fr 1fr 1fr;gap:10px;padding:17px 20px;border-top:1px solid #edf1ec;overflow-wrap:anywhere}
+.lr span{text-align:right}.lr .more{color:#107247}.lr .less{color:#ab4528}
+.empty-ledger{background:white;padding:40px 18px;text-align:center;border-radius:20px;color:#50685f;line-height:1.9}
+.empty-ledger b{display:block;color:#154b38;font-size:21px;margin-bottom:10px}
+@media(max-width:600px){.lr{grid-template-columns:1fr auto;padding:12px 14px;gap:4px}.lr span{grid-column:1/-1;text-align:left}.lb header{padding:12px}.ledger-top{align-items:start;flex-direction:column}#ledger-head{padding:18px}#main-tabs [role=tab]{padding:8px 14px!important}}

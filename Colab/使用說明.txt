@@ -1,0 +1,1 @@
+上傳 SmartFridge_AI_Full.ipynb 至 Colab，閱讀第一格，執行第 2–5 格開站。無需上傳 ZIP。照片和錄音由使用者自行選擇。備份請執行第 7 格。
