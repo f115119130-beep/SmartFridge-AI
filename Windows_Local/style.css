@@ -42,3 +42,15 @@ footer{display:none!important}
 .empty-ledger{background:white;padding:40px 18px;text-align:center;border-radius:20px;color:#50685f;line-height:1.9}
 .empty-ledger b{display:block;color:#154b38;font-size:21px;margin-bottom:10px}
 @media(max-width:600px){.lr{grid-template-columns:1fr auto;padding:12px 14px;gap:4px}.lr span{grid-column:1/-1;text-align:left}.lb header{padding:12px}.ledger-top{align-items:start;flex-direction:column}#ledger-head{padding:18px}#main-tabs [role=tab]{padding:8px 14px!important}}
+
+.gradio-container{max-width:1280px!important}
+.monitor{background:#fff;border:1px solid #dce7df;padding:18px;border-radius:18px;color:#184938;overflow-wrap:anywhere}
+.monitor h3{font-size:19px;margin:10px 0;color:#11513e}
+.monitor h4{font-size:16px;color:#123e32;margin:6px 0}
+.monitor span{background:#e8f9ba;padding:3px 8px;border-radius:8px;font-size:14px;color:#174834}
+.monitor section{padding:14px 0;border-top:1px solid #dfe9e3}
+.monitor small,.monitor p{color:#49675d;line-height:1.65;margin:6px 0}
+.monitor details{padding:9px 0;cursor:pointer;color:#155b45}
+.monitor pre{white-space:pre-wrap;max-height:320px;overflow:auto;font-size:14px;padding:12px;background:#f0f6f2;color:#123e32}
+#activity{max-height:640px;overflow:auto}
+@media(max-width:700px){#main-tabs [role=tab]{font-size:14px!important;padding:7px!important}}

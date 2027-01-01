@@ -9,7 +9,7 @@ if not exist "%P%" (
  pause
  exit /b 1
 )
-"%P%" test_google_ai.py
+"%P%" test_google_ai.py %*
 set "RC=%ERRORLEVEL%"
 pause
 exit /b %RC%

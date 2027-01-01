@@ -12,6 +12,8 @@
 
 [Watch on YouTube (3 min 30 s)](https://youtu.be/HZSuf9bm9mE)
 
+Since filming, I added an activity log and a rules panel. [See the six tools and try a blocked deduction](docs/AI_WORKFLOW.md) · [Privacy](PRIVACY.md)
+
 English narration and subtitles accompany real Mandarin conversations. The narration and assistant voice are synthetic.
 
 [0:20 AI models](https://youtu.be/HZSuf9bm9mE?t=20) · [0:35 Function calling](https://youtu.be/HZSuf9bm9mE?t=35) · [0:47 Inventory checks](https://youtu.be/HZSuf9bm9mE?t=47) · [1:19 Recipe retrieval](https://youtu.be/HZSuf9bm9mE?t=79) · [1:35 Live voice](https://youtu.be/HZSuf9bm9mE?t=95) · [2:43 Inventory history](https://youtu.be/HZSuf9bm9mE?t=163) · [2:59 Speech to text](https://youtu.be/HZSuf9bm9mE?t=179) · [3:09 Photo recognition](https://youtu.be/HZSuf9bm9mE?t=189)
@@ -114,10 +116,10 @@ A misheard number can change the next dinner suggestion. When the [live tool](Wi
 
 ## 4. Results
 
-- **What works well:** All 29 offline tests passed. With three eggs and two tomatoes, the app suggested tomato scrambled eggs and flagged missing noodles for tomato egg noodles.
-- **Limitations:** Matching ingredient names cannot tell whether I have enough for two servings. A plausible but misheard number still needs human review.
-- **Speed:** Reading SQLite and ranking 50 recipes took about 2 ms locally (median of 100 runs after warm-up, embeddings off). This excludes the browser, network and model. Live voice latency has not been benchmarked.
-- **Next step:** Compare recipe quantities with the requested serving size and flag uncertain units.
+- **Tests** — 41 offline tests passed. The Live connection test is opt-in.
+- **Limits** — Portions are estimates for two. Bottle sizes and spoken quantities need human review.
+- **Timing** — The activity panel shows processing times. End-to-end voice latency remains unmeasured.
+- **Next step** — Verify recipe quantities and support different serving sizes.
 
 ## 5. How to Run It
 

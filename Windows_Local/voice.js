@@ -34,7 +34,7 @@ document.addEventListener('click',async ev=>{
  let ws=v.socket=new WebSocket(url)
  ws.binaryType='arraybuffer'
  v.timer=setTimeout(()=>finish(v,'連線逾時，請重試或上傳錄音。'),35000)
- ws.onclose=()=>finish(v,'語音已斷線，請按開始重連或上傳錄音。')
+ ws.onclose=()=>finish(v,'語音已中斷。按「開始即時語音」重新連線，請先核對上一筆提案。')
  ws.onmessage=event=>{
  if(current!==v)return
  if(typeof event.data==='string'){

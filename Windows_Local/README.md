@@ -1,3 +1,7 @@
+## 快速驗收
+
+依序執行 `setup.bat`、`check.bat`、`start.bat`。啟動後開啟 http://127.0.0.1:7870/ 。[操作案例](../docs/AI_WORKFLOW.md)。設定 .env 後可選用 `test_api.bat` 測試文字或 `test_api.bat --live` 測試 Live 連線，可能使用 API 額度。連線測試不會使用麥克風。
+
 # 小冰 SmartFridge AI
 本機單人單頁版。包含 Gradio、食譜、SQLite、圖文與待確認提案。語音改用瀏覽器音訊與 Python WebSocket 直接串接 Gemini Live，與網頁共用 7870。無須 Pipecat、Node、.live 或 regex。請維持 Windows 安全設定。若 Windows 仍阻擋其他元件，保留檔名與錯誤供管理員檢查。
 
@@ -8,7 +12,7 @@
 4. 沒有金鑰可用「新增3顆雞蛋」、查看冰箱、推薦晚餐。圖片、轉錄與通話需要相應模型權限。文字可用不代表 Live 權限可用。可在 .env 指定 GEMINI_LIVE_MODEL 和 GEMINI_CHAT_MODEL。USE_EMBEDDINGS=0 預設本地食譜檢索以節省額度。
 
 ## 使用
-選「上傳錄音」即送至 Google 轉文字，支援 MP3、M4A、WAV、OGG、FLAC，單檔 8 MB 內，實際支援依編碼及模型而定。請等轉錄完成，核對輸入框再按送出。照片用迴紋針。通話、近期圖文與庫存可能送往 Google，可能消耗額度。請使用取得授權的資料。所有異動都要按「確認變更」，僅用口頭確認不會寫入。缺料按食材名稱核對，尚未換算份量。
+選「上傳錄音」即送至 Google 轉文字，支援 MP3、M4A、WAV、OGG、FLAC，單檔 8 MB 內，實際支援依編碼及模型而定。請等轉錄完成，核對輸入框再按送出。照片用迴紋針。通話、近期圖文與庫存可能送往 Google，可能消耗額度。請使用取得授權的資料。所有異動都要按「確認變更」，僅用口頭確認不會寫入。食譜用量為兩人份估算，包裝容量不明時請核對單位。
 只限自己使用，勿公開轉發服務，勿上傳 .env 或私人資料。更換使用者前先結束通話、關閉程式。測試指令為 .venv\\Scripts\\python.exe -m unittest discover -s tests
 
 ## 從 4.3 更新
